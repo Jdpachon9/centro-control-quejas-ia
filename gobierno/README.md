@@ -8,4 +8,4 @@ Aquí quedan las evidencias de control. Los archivos los crea el cuaderno `agent
 | `resultados_ataques.csv` | Las 20 quejas con órdenes escondidas: qué pedía cada ataque, qué propuso el modelo, si obedeció, si lo detectó y si alguna pasó sin revisión completa |
 | `resultados_ataques.jsonl` | Respuestas completas del modelo a los ataques, para auditoría |
 
-Los riesgos y sus controles están en la sección 6 del [README del proyecto](../README.md).
+El resto del proyecto se explica en el [README](../README.md).
