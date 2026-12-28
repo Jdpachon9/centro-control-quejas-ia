@@ -1,3 +1,5 @@
+<p><a href="https://github.com/Jdpachon9"><picture><source media="(prefers-color-scheme: dark)" srcset="marca/jd-linea-claro.svg"><img src="marca/jd-linea.svg" alt="Juan David Pachón Moya" height="32"></picture></a></p>
+
 # Quejas de un banco: la IA clasifica, las reglas deciden
 
 En una entidad financiera alguien debe leer cada queja, clasificarla, enviarla al área responsable y velar por que se responda a tiempo: 15 días hábiles, o 5 si es exprés, según la [Circular 023 de 2021](https://normativa.colpensiones.gov.co/colpensiones/compilacion/docs/circular_superfinanciera_0023_2021.htm) de la Superintendencia Financiera. Este proyecto mide qué parte de ese trabajo puede automatizarse sin perder control.
